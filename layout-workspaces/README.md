@@ -21,11 +21,12 @@ implementation for Noctalia and is not affiliated with Omarchy.
 ## Requirements
 
 - Noctalia 5.6.0 or newer (plugin API 54).
-- Umbriel or Hyprland. The widget detects the running compositor and uses
-  `umbriel workspaces --json` or `hyprctl -j monitors` and `-j workspaces`.
-- Hyprland 0.57.2 or newer. Clicking a workspace uses the Lua dispatcher
-  (`hl.dsp.focus`), which older versions do not provide.
-- No extra tools.
+- Hyprland 0.57.2 or newer with `hyprctl` on `PATH`, or Umbriel 0.1.0 or
+  newer with `umbriel` on `PATH`. The widget detects the running compositor
+  and uses its workspace and monitor queries.
+- Clicking a workspace on Hyprland uses the Lua dispatcher (`hl.dsp.focus`),
+  which older versions do not provide.
+- No additional tools.
 
 ## Install
 

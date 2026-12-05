@@ -7,6 +7,7 @@ license      = "MIT"
 description  = "Workspace numbers with the active workspace shown as its layout glyph."
 icon         = "layout-grid"
 tags         = ["bar", "indicator", "utility", "hyprland", "umbriel"]
+dependencies = ["hyprctl", "umbriel"]
 
 [[setting]]
 key         = "slots"
