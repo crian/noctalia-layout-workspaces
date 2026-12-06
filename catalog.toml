@@ -1,0 +1,10 @@
+[[plugin]]
+id = "crian/layout-workspaces"
+name = "Layout Workspaces"
+version = "1.0.0"
+author = "crian"
+license = "MIT"
+icon = "layout-grid"
+description = "Workspace numbers with the active workspace shown as its layout glyph."
+plugin_api = 54
+tags = ["bar", "indicator", "utility", "hyprland", "umbriel"]
